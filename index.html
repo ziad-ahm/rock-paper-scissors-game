@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/1828/1828884.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+    <p id="title" class="title">Rock Paper Scissors</p>
+
+    <button class="move-button" onclick="playGame('rock')">
+        ✊
+    </button>
+
+    <button class="move-button" onclick="playGame('paper')">
+        ✋
+    </button>
+
+    <button class="move-button" onclick="playGame('scissors')">
+        ✌️
+    </button>
+
+    <p class="result"></p>
+
+    <p class="score"></p>
+
+    <button class="reset-score-button" onclick="restartScore()">
+        <i class="fa-solid fa-arrow-rotate-left"></i> Reset Score
+    </button>
+
+
+    <script src="index.js"></script>  
+</body>
+</html>
