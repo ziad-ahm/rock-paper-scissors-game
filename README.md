@@ -14,3 +14,7 @@ A simple Rock Paper Scissors game built using HTML, CSS and JavaScript.
 - HTML
 - CSS
 - JavaScript
+
+## Live Demo
+
+[https://ziad-ahm.github.io/rock-paper-scissors-game/](https://ziad-ahm.github.io/rock-paper-scissors-game/)
